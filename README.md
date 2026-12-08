@@ -47,7 +47,7 @@
 
 ```mermaid
 flowchart LR
-    FE[Vue 3 + Element Plus 前端] -->|HTTP / Bearer Token| BE[业务后端<br/>Spring Boot 3.2]
+    FE[Vue 3 + Element Plus 前端] -->|HTTP / Bearer Token| BE[业务后端<br/>Spring Boot 4.1]
     BE --> DB[(MySQL)]
     BE -->|同步调用| AG[AI Agent 服务]
     AG --> VDB[(Milvus 向量数据库)]
